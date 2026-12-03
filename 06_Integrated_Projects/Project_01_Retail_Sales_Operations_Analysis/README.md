@@ -1,49 +1,83 @@
-
 # Retail Sales & Operations Performance Analysis
 
 ## 1. Project Overview
 
-An integrated business analytics project focused on analysing retail sales performance and operational efficiency using data-driven techniques.
+An integrated business analytics project focused on analysing retail sales performance, profitability and operational efficiency using data-driven techniques.
+
+The project uses the Superstore retail dataset to investigate business performance and identify areas requiring operational attention.
 
 ## 2. Business Problem
 
-Retail businesses need to understand sales trends, product performance and operational indicators to make informed business decisions.
+Retail businesses need to understand sales trends, product performance, profitability and operational indicators to make informed business decisions.
+
+This project examines these areas to identify performance patterns, potential inefficiencies and opportunities for improvement.
 
 ## 3. Project Objectives
 
-- Analyse overall sales performance.
+- Analyse overall sales and profitability performance.
 - Identify top-performing products and categories.
-- Evaluate regional sales trends.
-- Examine monthly revenue patterns.
-- Identify operational improvement opportunities.
-- Develop actionable business recommendations.
+- Evaluate regional sales and profit trends.
+- Examine monthly and annual performance patterns.
+- Assess discount-related profitability.
+- Investigate data quality and operational indicators.
+- Develop evidence-based business insights and recommendations.
 
 ## 4. Tools and Technologies
 
-- Microsoft Excel
-- SQL
-- Python
-- Power BI
+**Completed work:**
+- Microsoft Excel – Data analysis, KPI calculations and dashboard development.
+- Microsoft SQL Server – Data validation, data quality investigation and business analysis.
+
+**Planned work:**
+- Python – Further data analysis and exploration.
+- Microsoft Power BI – Additional business intelligence dashboard development.
 
 ## 5. Project Methodology
 
-1. Dataset identification
-2. Data understanding
-3. Data cleaning and preparation
-4. Exploratory data analysis
-5. Business performance analysis
-6. Visualization and dashboard development
-7. Findings and recommendations
+1. Dataset identification and understanding.
+2. Data inspection and quality assessment.
+3. Data validation and consistency investigation.
+4. Sales and profitability analysis.
+5. Product, category and regional performance analysis.
+6. Operational performance investigation.
+7. Dashboard development and interpretation.
+8. Documentation of findings and business insights.
 
 ## 6. Project Status
 
-Planning and documentation.
+**Completed:**
+- Excel-based retail sales and operations analysis.
+- KPI calculations and dashboard development.
+- SQL Server database setup and initial data inspection.
+- SQL data quality assessment and validation.
+- Customer ID and Customer Name consistency investigation.
+- SQL-based business performance analysis.
+- Data quality findings documentation.
 
-## 7. Expected Deliverables
+**In progress:**
+- Final project documentation and GitHub publication.
 
-- Cleaned dataset
-- Excel analysis
-- SQL queries
-- Python analysis
-- Power BI dashboard
-- Business insights and recommendations
+**Planned:**
+- Python-based analysis.
+- Microsoft Power BI dashboard development.
+- Further business insights and recommendations.
+
+## 7. Project Deliverables
+
+| Deliverable | Status |
+|---|---|
+| Excel analysis and dashboard | Completed |
+| SQL database setup and scripts | Completed |
+| Data quality investigation | Completed |
+| Data quality findings summary | Completed |
+| Python analysis | Planned |
+| Power BI dashboard | Planned |
+| Final consolidated business recommendations | Pending |
+
+## 8. Data Source
+
+Superstore retail dataset, originally provided in Excel format and used for the project's analytical work.
+
+## 9. Project Approach
+
+The project follows an evidence-based approach. Identified data anomalies are investigated and documented rather than automatically modified or removed. Business findings are interpreted in the context of the dataset's limitations.
