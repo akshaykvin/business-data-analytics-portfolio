@@ -170,7 +170,7 @@ Review discount levels alongside profit margins and product performance. Investi
 
 The average order-to-ship duration was approximately **3.96 days**.
 
-| Ship Mode | Average Shipping Days | Order Count |
+| Ship Mode | Average Shipping Days | Order-Line Records |
 |---|---:|---:|
 | Same Day | 0.04 | 547 |
 | First Class | 2.18 | 1,548 |
@@ -197,11 +197,13 @@ Monitor processing and shipping duration by ship mode. Review whether Standard C
 
 The return analysis recorded the following category counts:
 
-| Category | Returned Transaction Count |
+| Category | Returned Orders by Category |
 |---|---:|
 | Office Supplies | 234 |
 | Furniture | 136 |
 | Technology | 123 |
+
+Category-level returned-order counts may overlap because a single returned order can contain products from multiple categories. Therefore, these counts should not be added together to calculate total returned orders.
 
 The regional return counts were highest in West (189), followed by East (44), Central (39) and South (24).
 
