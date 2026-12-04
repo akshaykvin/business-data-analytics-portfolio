@@ -154,15 +154,17 @@ Product-level rankings and loss-making product analysis may be affected because 
 
 **Finding**
 
-The analysis examined profitability across discount levels. The results should be interpreted as observed associations rather than evidence that discounts directly caused changes in profit.
+- Orders with 0% discount recorded a profit margin of 29.56%.
+- Orders with 20% discount recorded a profit margin of 11.77%.
+- Discount levels of 30% and above each recorded negative aggregate profit.
 
 **Business implication**
 
-Discounting can influence transaction revenue and profitability, but its effect may differ depending on product, quantity and transaction characteristics.
+The analysis shows an association between higher discount levels and weaker profitability. However, this does not establish that discounts alone caused the losses. Product mix, cost structure, order characteristics and other factors may also influence profitability.
 
 **Recommendation**
 
-Review discount levels alongside profit margins and product performance. Investigate discount levels associated with weaker profitability and evaluate whether discount policies need adjustment. Avoid assuming that reducing discounts alone will improve profit without further analysis.
+Review discount levels alongside product profitability and order characteristics. Establish appropriate discount controls, particularly for products and categories with consistently weak margins. Evaluate the profitability impact before expanding high-discount promotions.
 
 ### 2.8 Shipping Performance
 
