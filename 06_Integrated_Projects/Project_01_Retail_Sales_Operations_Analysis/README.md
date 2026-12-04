@@ -75,6 +75,8 @@ This project examines these areas to identify performance patterns, potential in
 | Power BI dashboard | Planned |
 | Final consolidated business recommendations | Completed |
 
+- **Excel Analysis Workbook:** [Retail_Sales_Operations_Analysis.xlsx](./Retail_Sales_Operations_Analysis.xlsx)
+
 ## 8. Data Source
 
 Superstore retail dataset, originally provided in Excel format and used for data inspection, quality assessment, business performance analysis and operational analysis.
