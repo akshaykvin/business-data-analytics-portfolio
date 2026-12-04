@@ -207,8 +207,10 @@ ORDER BY
      Furniture - 136
      Technology - 123
 
-  5. Category-level and regional returned-order counts
-     may overlap and must not be added together.
+  5. Category-level returned-order counts overlap because
+     an order may contain products from multiple categories.
+     Therefore, category counts must not be added to derive
+     the overall number of returned orders.
 
   Reporting scope:
   Analysis uses the full dataset available in
