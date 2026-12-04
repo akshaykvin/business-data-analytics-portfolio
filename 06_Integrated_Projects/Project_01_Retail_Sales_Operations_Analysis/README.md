@@ -62,7 +62,6 @@ This project examines these areas to identify performance patterns, potential in
 **Planned:**
 - Python-based analysis.
 - Microsoft Power BI dashboard development.
-- Further business insights and recommendations.
 
 ## 7. Project Deliverables
 
