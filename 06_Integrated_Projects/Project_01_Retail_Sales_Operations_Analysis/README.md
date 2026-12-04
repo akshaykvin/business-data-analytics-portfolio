@@ -54,10 +54,10 @@ This project examines these areas to identify performance patterns, potential in
 - Customer ID and Customer Name consistency investigation.
 - SQL-based business performance analysis.
 - Data quality findings documentation.
+- Consolidation of business insights and recommendations.
 
 **In progress:**
 - Final project documentation and review.
-- Consolidation of business insights and recommendations.
 
 **Planned:**
 - Python-based analysis.
