@@ -2,7 +2,8 @@
 
 ## 1. Project Overview
 
-An integrated business analytics project focused on analysing retail sales performance, profitability and operational efficiency using data-driven techniques.
+An integrated business analytics project focused on analysing retail sales performance, profitability and operational performance using data-driven techniques.
+
 
 The project uses the Superstore retail dataset to investigate business performance and identify areas requiring operational attention.
 
@@ -55,7 +56,8 @@ This project examines these areas to identify performance patterns, potential in
 - Data quality findings documentation.
 
 **In progress:**
-- Final project documentation and GitHub publication.
+- Final project documentation and review.
+- Consolidation of business insights and recommendations.
 
 **Planned:**
 - Python-based analysis.
@@ -76,8 +78,16 @@ This project examines these areas to identify performance patterns, potential in
 
 ## 8. Data Source
 
-Superstore retail dataset, originally provided in Excel format and used for the project's analytical work.
+Superstore retail dataset, originally provided in Excel format and used for data inspection, quality assessment, business performance analysis and operational analysis.
 
 ## 9. Project Approach
 
 The project follows an evidence-based approach. Identified data anomalies are investigated and documented rather than automatically modified or removed. Business findings are interpreted in the context of the dataset's limitations.
+
+## 10. Reporting Scope and Data Limitations
+
+- The primary SQL business performance analysis uses the full dataset available in the staging view, including records with Order Dates after 30 November 2026.
+- The Excel–SQL year-to-date reconciliation is separately scoped to January-November for 2025 and 2026.
+- The product data quality investigation identified 32 Product IDs associated with multiple distinct Product Names, affecting 343 transaction records.
+- Product-level results are interpreted with caution because the source dataset does not provide an authoritative product master to validate these mappings.
+- Identified source-data anomalies are documented rather than silently corrected or removed.
