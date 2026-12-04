@@ -74,8 +74,10 @@ This project examines these areas to identify performance patterns, potential in
 | Python analysis | Planned |
 | Power BI dashboard | Planned |
 | Final consolidated business recommendations | Completed |
+| Operational Performance Analysis (SQL) | Completed |
 
 - **Excel Analysis Workbook:** [Retail_Sales_Operations_Analysis.xlsx](./Retail_Sales_Operations_Analysis.xlsx)
+- [Operational Performance Analysis.sql](Operational%20Performance%20Analysis.sql)
 
 ## 8. Data Source
 
