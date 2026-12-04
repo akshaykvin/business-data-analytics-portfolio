@@ -81,7 +81,28 @@ No Customer IDs were merged, and no source records were modified.
 - 523 records had the same Order Date and Ship Date.
 - 9,671 records had a later Ship Date.
 
-**Conclusion:** The chronological relationship between order and shipping dates was valid.
+**Conclusion:** No invalid chronological relationships between Order Date and Ship Date were identified. However, separate reporting-cutoff checks identified records dated after 30 November 2026, as documented in Section 2.2.1.
+
+#### 2.2.1 Reporting Cutoff and After-Cutoff Records
+
+**Reporting Cutoff:** 30 November 2026
+
+The following records contain dates beyond the defined reporting cutoff:
+
+| Data Quality Check | Transaction Rows | Distinct Orders |
+|---|---:|---:|
+| Order Dates after 30 November 2026 | 482 | 236 |
+| Ship Dates after 30 November 2026 | 531 | 261 |
+| Returned orders with Order Dates after the cutoff | 45 | 18 |
+
+**Investigation Result:**
+
+- These records were identified using the reporting cutoff of 30 November 2026.
+- The after-cutoff Order Date records include both returned and non-returned orders.
+- The returned-order subset contains 45 transaction rows across 18 distinct orders.
+- These counts may overlap and should not be added together.
+
+**Conclusion:** Records dated after the reporting cutoff were identified and retained in the original dataset. They were not automatically excluded or modified. Their validity requires source verification before being treated as completed-period business activity.
 
 #### 2.3 Numeric Value Validation
 
