@@ -52,7 +52,9 @@ This project examines these areas to identify performance patterns, potential in
 - SQL Server database setup and initial data inspection.
 - SQL data quality assessment and validation.
 - Customer ID and Customer Name consistency investigation.
-- SQL-based business performance analysis.
+- SQL-based business performance and operational performance analysis.
+- SQL data quality investigation, staging, corrected data import and validation.
+- Completion and upload of all 10 numbered SQL scripts (01–10).
 - Data quality findings documentation.
 - Consolidation of business insights and recommendations.
 
@@ -68,7 +70,7 @@ This project examines these areas to identify performance patterns, potential in
 | Deliverable | Status |
 |---|---|
 | Excel analysis and dashboard | Completed |
-| SQL database setup and scripts | Completed |
+| SQL database setup and scripts (01–10) | Completed |
 | Data quality investigation | Completed |
 | Data quality findings summary | Completed |
 | Python analysis | Planned |
@@ -77,7 +79,17 @@ This project examines these areas to identify performance patterns, potential in
 | Operational Performance Analysis (SQL) | Completed |
 
 - **Excel Analysis Workbook:** [Retail_Sales_Operations_Analysis.xlsx](./Retail_Sales_Operations_Analysis.xlsx)
-- [Operational Performance Analysis.sql](Operational%20Performance%20Analysis.sql)
+- **SQL Scripts (01–10):**
+  - [01 – Database Setup and Initial Data Inspection](./01_Database_Setup_and_Initial_Data_Inspection.sql)
+  - [02 – Data Quality Assessment and Validation](./02_Data_Quality_Assessment_and_Validation.sql)
+  - [03 – Customer ID and Name Consistency Investigation](./03_Customer_ID_and_Name_Consistency_Investigation.sql)
+  - [04 – Business Performance and Profitability Analysis](./04_Business_Performance_and_Profitability_Analysis.sql)
+  - [05 – Operational Performance Analysis](./05_Operational_Performance_Analysis.sql)
+  - [06 – Data Quality Investigation and Correction](./06_SQL_Data_Quality_Investigation_and_Correction.sql)
+  - [07 – Staging Table Creation](./07_SQL_Staging_Table_Creation.sql)
+  - [08 – Staging Data Validation](./08_SQL_Staging_Data_Validation.sql)
+  - [09 – Corrected Data Import and Validation](./09_SQL_Corrected_Data_Import_and_Validation.sql)
+  - [10 – Staging Table Diagnostic](./10_SQL_Staging_Table_Diagnostic.sql)
 
 ## 8. Data Source
 
