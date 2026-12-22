@@ -214,4 +214,96 @@ Identified anomalies were investigated and documented. The findings should be co
 
 The assessment supports further analytical use of the dataset while acknowledging the identified data limitations.
 
+### 6. SQL Import Correction and Final Validation
 
+#### 6.1 Postal Code Import Issue and Correction
+
+During the initial SQL import from the analysed Excel workbook, 211 Postal Code values were imported as NULL because the import process inferred an unsuitable data type for the column. This affected alphanumeric postal codes and postal codes containing leading zeros.
+
+To correct this issue, a CSV file was prepared with Postal Code values retained as text and imported into `dbo.Orders_Staging`.
+
+The staging table validation confirmed:
+
+- Total records: 10,194
+- Missing Postal Codes: 0
+- Longest Product Name: 127 characters
+- Invalid date conversions: 0
+- Invalid numeric conversions: 0
+
+The staging data passed the tested conversion and completeness checks.
+
+#### 6.2 Corrected Table Reload
+
+After validating the staging data, the records were transferred to `dbo.Orders_Corrected` using explicit data conversions and a transaction-based reload process.
+
+The final validation produced the following results:
+
+| Validation Metric | Result |
+|---|---:|
+| Total Records | 10,194 |
+| Unique Row IDs | 10,194 |
+| Missing Postal Codes | 0 |
+| Total Sales | 2,326,534.3543 |
+| Total Profit | 292,296.8146 |
+| First Order Date | 2023-01-03 |
+| Last Order Date | 2026-12-30 |
+
+The corrected table contains one complete copy of the dataset, with no duplicate Row IDs or missing Postal Codes.
+
+#### 6.3 Staging View Validation
+
+The view `dbo.vw_Orders_Stage` was updated to retrieve data from `dbo.Orders_Corrected`.
+
+The view validation returned:
+
+- Total records: 10,194
+- Unique Row IDs: 10,194
+- Missing Postal Codes: 0
+- Total Sales: 2,326,534.3543
+- Total Profit: 292,296.8146
+
+The view results matched the corrected table, confirming that the view references the corrected dataset successfully.
+
+#### 6.4 Original Table and Backup Preservation
+
+The record counts of the project tables were checked after the correction process.
+
+| Table | Total Records |
+|---|---:|
+| Original Table (`dbo.[Orders$]`) | 10,194 |
+| Backup Table (`dbo.Orders_Import_Backup_20261209`) | 40,776 |
+| Staging Table (`dbo.Orders_Staging`) | 10,194 |
+| Corrected Table (`dbo.Orders_Corrected`) | 10,194 |
+
+The original table retained its initial 10,194 records and was not modified during the correction process. The staging and corrected tables also contain 10,194 records each.
+
+#### 6.5 Backup Table Duplication Finding
+
+Further validation identified an issue in `dbo.Orders_Import_Backup_20261209`.
+
+The backup table contains:
+
+- Total records: 40,776
+- Unique Row IDs: 10,194
+- Missing Postal Codes: 844
+- Occurrences per Row ID: 4
+
+Each original Row ID appears four times in the backup table. The 844 missing Postal Code values correspond to the original 211 missing values repeated four times.
+
+The backup table was retained without modification and was not used as the source for the corrected data reload.
+
+This finding is documented as a backup-table duplication issue and should be considered if the backup is used in any future analysis.
+
+#### 6.6 Final SQL Validation Summary
+
+The SQL correction and validation process established the following:
+
+- The original table was preserved with its initial records.
+- The staging table contains 10,194 records with no missing Postal Codes.
+- The corrected table contains 10,194 records and 10,194 unique Row IDs.
+- The corrected table's sales and profit totals match the validated project dataset.
+- The staging view returns results consistent with the corrected table.
+- The backup table contains four copies of each Row ID and retains the original Postal Code completeness issue.
+- The database-object dependency check did not identify recorded SQL object dependencies on the original table. This check does not cover external files or application-level dependencies.
+
+**Final Assessment:** The corrected SQL dataset and staging view passed the final record-count, Row ID uniqueness, Postal Code completeness, and financial-total validations. The original table and backup were preserved, and the backup-table duplication issue was documented rather than modified.
