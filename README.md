@@ -8,6 +8,15 @@ I am an MBA graduate specializing in **Business Analytics and Operations Managem
 
 This repository documents my learning journey, practical projects and analytical work.
 
+## Featured Project
+**[Retail Sales & Operations Performance Analysis](06_Integrated_Projects/Project_01_Retail_Sales_Operations_Analysis/)**
+Superstore dataset: sales, profitability, discounts, shipping, returns and data quality.
+
+- **Completed:** Excel analysis and dashboard, SQL Server scripts, documented findings
+- **Planned next:** Python analysis, Power BI dashboard
+
+**Portfolio website:** [akshaykvin.github.io](https://akshaykvin.github.io/)
+
 ## Areas of Interest
 
 - **Business Analytics:** Business intelligence, market research and strategic decision-making.
